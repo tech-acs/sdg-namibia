@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_GRAMBQ,516,PT,2025-03-25T00:00:00,2008-2016,100.0
+2017,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_OPAMBQ,516,PT,2025-03-25T00:00:00,2008-2016,60.0
+2017,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_RVAMBQ,516,PT,2025-03-25T00:00:00,2020-2020,85.71
+2023,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_RVAMBQ,516,PT,2025-03-25T00:00:00,2020-2020,63.0
+2017,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_WBAMBQ,516,PT,2025-03-25T00:00:00,2020-2020,78.57
+2023,A,0,"Ministry of Agriculture, Water and Forestry",EN_H2O_WBAMBQ,516,PT,2025-03-25T00:00:00,2020-2020,63.0

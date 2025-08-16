@@ -1,0 +1,121 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00681
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00994
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01268
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01563
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02296
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.4472
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.82047
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.09598
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.58668
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.78242
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.96542
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.63786
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.62397
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.43865
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.60178
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.88695
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.17813
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.29191
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.52007
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.44658
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.80128
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.00503
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.3219
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,1.55877
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.54614
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.1871
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.8756
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.82686
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.12345
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08187
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0438
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02014
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01957
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01073
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01327
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01938
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08908
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.1782
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.22001
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.40492
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.43022
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.25612
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.22553
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.08693
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.33425
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.3161
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.17621
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.0487
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00173
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00253
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00363
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01436
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02054
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.04328
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.38625
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.3914
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0914
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.21384
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.09556
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,516,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.45179
+2005,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,134.0
+2006,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,198.0
+2007,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,256.0
+2008,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,320.0
+2009,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,477.0
+2010,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,9435.0
+2011,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,17610.0
+2012,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,24053.0
+2013,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,35740.0
+2014,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,41212.0
+2015,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,70408.0
+2016,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,64343.0
+2017,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,65779.0
+2018,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,62852.0
+2019,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,68960.0
+2020,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,78778.0
+2021,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,89323.0
+2022,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,95125.0
+2023,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,None,NUMBER,2025-03-24T00:00:00,2023,,104303.0
+2010,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,9422.0
+2011,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,17198.0
+2012,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,22057.0
+2013,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,29776.0
+2014,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,36041.0
+2015,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,60453.0
+2016,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,53348.0
+2017,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,21950.0
+2018,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,21311.0
+2019,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,3272.0
+2020,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,2234.0
+2021,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,1231.0
+2022,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,582.0
+2023,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,The Authority has issued a directive for all internet speeds to be more than 2MBit/s.,580.0
+2009,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",223.0
+2010,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",280.0
+2011,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",416.0
+2012,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",1955.0
+2013,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",4014.0
+2014,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",5087.0
+2015,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",9614.0
+2016,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",10494.0
+2017,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",31489.0
+2018,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",31586.0
+2019,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",55314.0
+2020,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",63696.0
+2021,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",65095.0
+2022,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",62885.0
+2023,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Breakdown by speed covers fixed (wired)-broadband subscriptions, but excludes satellite broadband and terrestrial fixed wireless broadband",60705.0
+2012,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,38.0
+2013,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,57.0
+2014,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,84.0
+2015,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,341.0
+2016,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,501.0
+2017,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,1085.0
+2018,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,9955.0
+2019,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,10374.0
+2020,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,2494.0
+2021,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,6010.0
+2022,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,31658.0
+2023,A,0,Communications Regulatory Authority of Namibia,IT_NET_BBNDN,516,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,This includes all other fixed-broadbands which are not reported on speed. 2022 was also revised to include all Fixedbroad that were not reported on speed.,43018.0

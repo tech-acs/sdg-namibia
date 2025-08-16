@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,34.12
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,31.15
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,32.01
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,30.47
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,33.55
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,None,Y15T24,PT,2025-03-15T00:00:00,2018,31.88
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,37.72
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,35.16
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,36.5
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,33.05
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,38.75
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,F,Y15T24,PT,2025-03-15T00:00:00,2018,34.34
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,30.18
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,26.99
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,27.21
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,27.81
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,28.03
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,SL_TLF_NEET,516,M,Y15T24,PT,2025-03-15T00:00:00,2018,29.37

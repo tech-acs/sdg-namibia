@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1993,A,0,Based on data from NHIES. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,516,B50,PT,2025-08-11T00:00:00,2015,28.5
+2003,A,0,Based on data from NHIES. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,516,B50,PT,2025-08-11T00:00:00,2015,17.5
+2009,A,0,Based on data from NHIES. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,516,B50,PT,2025-08-11T00:00:00,2015,17.9
+2015,A,0,Based on data from NHIES. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,516,B50,PT,2025-08-11T00:00:00,2015,24.1

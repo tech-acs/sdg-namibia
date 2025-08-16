@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministry of Environment, Forestry and Tourism",SG_HAZ_CMRBASEL,516,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,"Ministry of Environment, Forestry and Tourism",SG_HAZ_CMRBASEL,516,PT,2025-03-21T00:00:00,2020-2024,40.0
+2025,A,0,"Ministry of Environment, Forestry and Tourism",SG_HAZ_CMRBASEL,516,PT,2025-03-21T00:00:00,2020-2024,60.0
+2025,A,0,"Ministry of Environment, Forestry and Tourism",SG_HAZ_CMRMNMT,516,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,"NATIONAL OZONE UNIT,  Ministry of Industrialisation and Trade",SG_HAZ_CMRMNTRL,516,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,"NATIONAL OZONE UNIT,  Ministry of Industrialisation and Trade",SG_HAZ_CMRMNTRL,516,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,"NATIONAL OZONE UNIT,  Ministry of Industrialisation and Trade",SG_HAZ_CMRMNTRL,516,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,"Ministry of Foreign Affairs /  Ministry of Agriculture, Water and Forestry",SG_HAZ_CMRROTDAM,516,PT,2025-03-21T00:00:00,2020-2024,10.0
+2020,A,0,"Ministry of Foreign Affairs /  Ministry of Agriculture, Water and Forestry",SG_HAZ_CMRROTDAM,516,PT,2025-03-21T00:00:00,2020-2024,9.0
+2025,A,0,"Ministry of Foreign Affairs /  Ministry of Agriculture, Water and Forestry",SG_HAZ_CMRROTDAM,516,PT,2025-03-21T00:00:00,2020-2024,36.07
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,516,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,516,PT,2025-03-21T00:00:00,2020-2024,25.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,516,PT,2025-03-21T00:00:00,2020-2024,40.0
